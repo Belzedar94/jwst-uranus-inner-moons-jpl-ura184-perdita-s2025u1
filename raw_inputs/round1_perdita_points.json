@@ -1,0 +1,30 @@
+{
+ "note": "seven JWST longitudes of Perdita as published in Round 1 (bundle_p2/results.json), degrees from a straight line; kept so that the referee values can be reproduced",
+ "jd": [
+  2460192.3196,
+  2460192.359059,
+  2460346.628497,
+  2460708.566607,
+  2460955.768038,
+  2461321.43117,
+  2461321.480005
+ ],
+ "deviation_deg": [
+  1.783,
+  1.896,
+  2.795,
+  2.942,
+  -0.1997,
+  -3.61,
+  -3.314
+ ],
+ "err_deg": [
+  0.2821,
+  0.2898,
+  0.2661,
+  0.2105,
+  0.2044,
+  0.2586,
+  0.2558
+ ]
+}

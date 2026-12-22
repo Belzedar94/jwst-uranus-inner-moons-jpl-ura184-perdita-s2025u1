@@ -1,0 +1,206 @@
+API VERSION: 1.2
+API SOURCE: NASA/JPL Horizons API
+
+*******************************************************************************
+ Revised: Sep 24, 2025             S2025_U1 / (Uranus)                    75052 
+
+           https://ssd.jpl.nasa.gov/sats/phys_par/ (physical properties)
+           https://ssd.jpl.nasa.gov/sats/elem/     (mean elements)
+
+ Uranian irregular satellite
+
+ Satellite Orbital Data (Epoch 2020-Jan-1 TDB; MEAN values wrt ecliptic plane):
+  Semi-major axis, a (km) = 57844.          Sid. orbital period =  0.4210 d
+  Eccentricity, e         = 0.039           Inclination, i      =          
+  Mean anomaly, M (deg)   = 275.6           Arg of periapse, w  = 
+*******************************************************************************
+
+
+*******************************************************************************
+Ephemeris / API_USER Mon Dec 21 15:45:46 2026 Pasadena, USA      / Horizons    
+*******************************************************************************
+Target body name: S2025_U1 (75052)                {source: ura184_merged}
+Center body name: James Webb Space Telescope (spacecraft) (-170) {source: JWST_MERGED}
+Center-site name: BODYCENTRIC
+*******************************************************************************
+Start time      : A.D. 2025-Feb-02 00:00:00.0000 UT      
+Stop  time      : A.D. 2025-Feb-02 12:00:00.0000 UT      
+Step-size       : 10 minutes
+*******************************************************************************
+Target pole/equ : undefined
+Target radii    : undefined                                                    
+Center geodetic : 0.0, 0.0, 0.0                   {E-lon(deg),Lat(deg),Alt(km)}
+Center cylindric: 0.0, 0.0, 0.0                   {E-lon(deg),Dxy(km),Dz(km)}
+Center pole/equ : ICRF
+Center radii    : undefined                                                    
+Target primary  : Uranus
+Vis. interferer : None
+Rel. light bend : Sun                             {source: ura184_merged}
+Rel. lght bnd GM: 1.3271E+11 km^3/s^2                                          
+Atmos refraction: NO (AIRLESS)
+RA format       : DEG
+Time format     : JD  
+Calendar mode   : Mixed Julian/Gregorian
+EOP file        : eop.261221.p270319                                           
+EOP coverage    : DATA-BASED 1962-JAN-20 TO 2026-DEC-21. PREDICTS-> 2027-MAR-18
+Units conversion: 1 au= 149597870.700 km, c= 299792.458 km/s, 1 day= 86400.0 s 
+Table cut-offs 1: Elevation (-90.0deg=NO ),Airmass     n.a.    , Daylight (NO )
+Table cut-offs 2: Solar elongation (  0.0,180.0=NO ),Local Hour Angle( 0.0=NO )
+Table cut-offs 3: RA/DEC angular rate (     0.0=NO )                           
+Table format    : Comma Separated Values (spreadsheet)
+*******************************************************************************************
+Date_________JDUT, , , R.A.___(ICRF), DEC____(ICRF),   X_(sat-prim), Y_(sat-prim), SatPANG,
+*******************************************************************************************
+$$SOE
+2460708.500000000, , ,  50.552765033,  18.259505765,         -0.097,       -4.256, 181.302,
+2460708.506944444, , ,  50.552884893,  18.259519379,          0.266,       -4.223, 176.396,
+2460708.513888889, , ,  50.553004036,  18.259544469,          0.626,       -4.148, 171.417,
+2460708.520833333, , ,  50.553121418,  18.259580908,          0.980,       -4.033, 166.341,
+2460708.527777778, , ,  50.553236000,  18.259628467,          1.324,       -3.878, 161.144,
+2460708.534722222, , ,  50.553346749,  18.259686807,          1.655,       -3.684, 155.802,
+2460708.541666667, , ,  50.553452652,  18.259755485,          1.970,       -3.452, 150.295,
+2460708.548611111, , ,  50.553552723,  18.259833949,          2.264,       -3.186, 144.604,
+2460708.555555556, , ,  50.553646012,  18.259921542,          2.535,       -2.887, 138.715,
+2460708.562500000, , ,  50.553731617,  18.260017499,          2.779,       -2.557, 132.620,
+2460708.569444444, , ,  50.553808692,  18.260120954,          2.994,       -2.201, 126.319,
+2460708.576388889, , ,  50.553876464,  18.260230939,          3.177,       -1.821, 119.820,
+2460708.583333333, , ,  50.553934239,  18.260346397,          3.326,       -1.422, 113.143,
+2460708.590277778, , ,  50.553981418,  18.260466179,          3.439,       -1.007, 106.318,
+2460708.597222222, , ,  50.554017507,  18.260589064,          3.513,       -0.581,  99.385,
+2460708.604166667, , ,  50.554042126,  18.260713761,          3.548,       -0.148,  92.389,
+2460708.611111111, , ,  50.554055025,  18.260838931,          3.543,        0.286,  85.380,
+2460708.618055556, , ,  50.554056089,  18.260963196,          3.497,        0.717,  78.409,
+2460708.625000000, , ,  50.554045348,  18.261085160,          3.411,        1.140,  71.520,
+2460708.631944444, , ,  50.554022979,  18.261203425,          3.285,        1.549,  64.748,
+2460708.638888889, , ,  50.553989314,  18.261316618,          3.120,        1.940,  58.120,
+2460708.645833333, , ,  50.553944836,  18.261423405,          2.917,        2.308,  51.651,
+2460708.652777778, , ,  50.553890180,  18.261522519,          2.680,        2.648,  45.344,
+2460708.659722222, , ,  50.553826124,  18.261612779,          2.411,        2.957,  39.196,
+2460708.666666667, , ,  50.553753580,  18.261693109,          2.113,        3.229,  33.192,
+2460708.673611111, , ,  50.553673581,  18.261762563,          1.788,        3.463,  27.316,
+2460708.680555556, , ,  50.553587269,  18.261820336,          1.442,        3.654,  21.543,
+2460708.687500000, , ,  50.553495873,  18.261865781,          1.079,        3.801,  15.850,
+2460708.694444444, , ,  50.553400688,  18.261898419,          0.703,        3.901,  10.208,
+2460708.701388889, , ,  50.553303060,  18.261917947,          0.318,        3.955,   4.590,
+2460708.708333333, , ,  50.553204355,  18.261924239,         -0.071,        3.960, 358.968,
+2460708.715277778, , ,  50.553105943,  18.261917347,         -0.459,        3.919, 353.314,
+2460708.722222222, , ,  50.553009175,  18.261897496,         -0.842,        3.830, 347.603,
+2460708.729166667, , ,  50.552915361,  18.261865078,         -1.214,        3.697, 341.812,
+2460708.736111111, , ,  50.552825752,  18.261820636,         -1.573,        3.519, 335.920,
+2460708.743055556, , ,  50.552741526,  18.261764859,         -1.913,        3.302, 329.911,
+2460708.750000000, , ,  50.552663767,  18.261698558,         -2.231,        3.046, 323.776,
+2460708.756944444, , ,  50.552593464,  18.261622658,         -2.524,        2.755, 317.509,
+2460708.763888889, , ,  50.552531491,  18.261538175,         -2.788,        2.434, 311.116,
+2460708.770833333, , ,  50.552478609,  18.261446201,         -3.022,        2.085, 304.610,
+2460708.777777778, , ,  50.552435456,  18.261347888,         -3.222,        1.714, 298.012,
+2460708.784722222, , ,  50.552402550,  18.261244430,         -3.388,        1.324, 291.351,
+2460708.791666667, , ,  50.552380284,  18.261137048,         -3.517,        0.920, 284.664,
+2460708.798611111, , ,  50.552368931,  18.261026973,         -3.609,        0.507, 277.991,
+2460708.805555556, , ,  50.552368647,  18.260915439,         -3.664,        0.088, 271.370,
+2460708.812500000, , ,  50.552379472,  18.260803663,         -3.680,       -0.332, 264.841,
+2460708.819444444, , ,  50.552401337,  18.260692840,         -3.659,       -0.749, 258.435,
+2460708.826388889, , ,  50.552434069,  18.260584131,         -3.601,       -1.158, 252.178,
+2460708.833333333, , ,  50.552477397,  18.260478653,         -3.507,       -1.555, 246.088,
+2460708.840277778, , ,  50.552530956,  18.260377476,         -3.378,       -1.937, 240.172,
+2460708.847222222, , ,  50.552594296,  18.260281611,         -3.216,       -2.300, 234.432,
+2460708.854166667, , ,  50.552666886,  18.260192009,         -3.023,       -2.640, 228.863,
+2460708.861111111, , ,  50.552748122,  18.260109554,         -2.799,       -2.955, 223.453,
+2460708.868055556, , ,  50.552837330,  18.260035057,         -2.549,       -3.241, 218.189,
+2460708.875000000, , ,  50.552933774,  18.259969255,         -2.275,       -3.496, 213.051,
+2460708.881944444, , ,  50.553036662,  18.259912806,         -1.978,       -3.717, 208.020,
+2460708.888888889, , ,  50.553145150,  18.259866286,         -1.662,       -3.902, 203.073,
+2460708.895833333, , ,  50.553258349,  18.259830184,         -1.331,       -4.050, 198.187,
+2460708.902777778, , ,  50.553375330,  18.259804903,         -0.986,       -4.159, 193.339,
+2460708.909722222, , ,  50.553495131,  18.259790754,         -0.632,       -4.228, 188.505,
+2460708.916666667, , ,  50.553616760,  18.259787954,         -0.272,       -4.256, 183.660,
+2460708.923611111, , ,  50.553739203,  18.259796627,          0.090,       -4.243, 178.780,
+2460708.930555556, , ,  50.553861431,  18.259816793,          0.452,       -4.189, 173.840,
+2460708.937500000, , ,  50.553982404,  18.259848375,          0.809,       -4.093, 168.814,
+2460708.944444444, , ,  50.554101081,  18.259891192,          1.159,       -3.957, 163.679,
+2460708.951388889, , ,  50.554216428,  18.259944959,          1.496,       -3.782, 158.411,
+2460708.958333333, , ,  50.554327421,  18.260009282,          1.819,       -3.569, 152.988,
+2460708.965277778, , ,  50.554433061,  18.260083663,          2.124,       -3.319, 147.390,
+2460708.972222222, , ,  50.554532381,  18.260167497,          2.406,       -3.036, 141.600,
+2460708.979166667, , ,  50.554624455,  18.260260071,          2.664,       -2.721, 135.608,
+2460708.986111111, , ,  50.554708409,  18.260360570,          2.893,       -2.377, 129.409,
+2460708.993055556, , ,  50.554783436,  18.260468075,          3.092,       -2.009, 123.008,
+2460709.000000000, , ,  50.554848801,  18.260581574,          3.258,       -1.619, 116.419,
+$$EOE
+*******************************************************************************************
+Column meaning:
+ 
+TIME
+
+  Times PRIOR to 1962 are UT1, a mean-solar time closely related to the
+prior but now-deprecated GMT. Times AFTER 1962 are in UTC, the current
+civil or "wall-clock" time-scale. UTC is kept within 0.9 seconds of UT1
+using integer leap-seconds for 1972 and later years.
+
+  Conversion from the internal Barycentric Dynamical Time (TDB) of solar
+system dynamics to the non-uniform civil UT time-scale requested for output
+has not been determined for UTC times after the next July or January 1st.
+Therefore, the last known leap-second is used as a constant over future
+intervals.
+
+  Time tags refer to the UT time-scale conversion from TDB on Earth
+regardless of observer location within the solar system, although clock
+rates may differ due to the local gravity field and no analog to "UT"
+may be defined for that location.
+
+  Any 'b' symbol in the 1st-column denotes a B.C. date. First-column blank
+(" ") denotes an A.D. date.
+ 
+CALENDAR SYSTEM
+
+  Mixed calendar mode was active such that calendar dates after AD 1582-Oct-15
+(if any) are in the modern Gregorian system. Dates prior to 1582-Oct-5 (if any)
+are in the Julian calendar system, which is automatically extended for dates
+prior to its adoption on 45-Jan-1 BC.  The Julian calendar is useful for
+matching historical dates. The Gregorian calendar more accurately corresponds
+to the Earth's orbital motion and seasons. A "Gregorian-only" calendar mode is
+available if such physical events are the primary interest.
+
+  NOTE: "n.a." in output means quantity "not available" at the print-time.
+ 
+ 'R.A.___(ICRF), DEC____(ICRF),' =
+  Astrometric right ascension and declination of the target center with
+respect to the observing site (coordinate origin) in the reference frame of
+the planetary ephemeris (ICRF). Compensated for down-leg light-time delay
+aberration.
+
+  Units: RA  in decimal degrees,  ddd.fffff{ffff}
+         DEC in decimal degrees,  sdd.fffff{ffff}
+ 
+ 'X_(sat-prim), Y_(sat-prim), SatPANG,' =
+   Satellite apparent differential coordinates in the plane-of-sky with
+respect to the primary body along with the satellite position angle.
+Differential coordinates are defined in RA as:
+
+     X= ((RA_sat - RA_primary) * cosine(DEC_primary))
+
+... and in DEC as:
+
+     Y= (DEC_sat - DEC_primary)
+
+Non-lunar satellites only. "SatPANG" is the counter-clockwise (CCW) position
+angle from the reference-frame of-date north-pole to a line from the primary
+center to the satellite center. Units: ARCSECONDS (X & Y), DEGREES (pos, angle)
+
+Computations by ...
+
+    Solar System Dynamics Group, Horizons On-Line Ephemeris System
+    4800 Oak Grove Drive, Jet Propulsion Laboratory
+    Pasadena, CA  91109   USA
+
+    General site: https://ssd.jpl.nasa.gov/
+    Mailing list: https://ssd.jpl.nasa.gov/email_list.html
+    System news : https://ssd.jpl.nasa.gov/horizons/news.html
+    User Guide  : https://ssd.jpl.nasa.gov/horizons/manual.html
+    Connect     : browser        https://ssd.jpl.nasa.gov/horizons/app.html#/x
+                  API            https://ssd-api.jpl.nasa.gov/doc/horizons.html
+                  command-line   telnet ssd.jpl.nasa.gov 6775
+                  e-mail/batch   https://ssd.jpl.nasa.gov/ftp/ssd/horizons_batch.txt
+                  scripts        https://ssd.jpl.nasa.gov/ftp/ssd/SCRIPTS
+    Inquiries   : Jon.D.Giorgini@jpl.nasa.gov
+
+*******************************************************************************************

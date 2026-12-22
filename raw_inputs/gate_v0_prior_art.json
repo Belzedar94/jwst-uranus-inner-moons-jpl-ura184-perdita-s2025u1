@@ -1,0 +1,510 @@
+{
+ "utc_window": "2026-12-21T22:58Z to 2026-12-22T00:20Z",
+ "skydex": {
+  "repo": "macrogrants/skydex",
+  "main_commit_first": "4bfccf44c4fa82b80fe1aa45e565ed8727e18e07",
+  "main_commit_refresh": "533c13b16cc224a3bad84b57b7c5cedcdb71ac5c",
+  "findings_files": 3191,
+  "open_prs_listed_by_title": 23,
+  "queries": [
+   {
+    "q": "PR search all states: ura184",
+    "count": 0
+   },
+   {
+    "q": "PR search all states: Perdita",
+    "count": 0
+   },
+   {
+    "q": "PR search all states: S/2025 U1",
+    "count": 0
+   },
+   {
+    "q": "PR search all states: Uranus ephemeris",
+    "count": 2,
+    "note": "407 and 573, both unrelated (Neptune error in astropy, planetary ephemeris)"
+   },
+   {
+    "q": "code search: ura184",
+    "count": 4,
+    "note": "Subaru irregular moon files that use ura184 as an input"
+   },
+   {
+    "q": "code search: Perdita",
+    "count": 3,
+    "note": "satellite name tables"
+   }
+  ]
+ },
+ "arxiv": [
+  {
+   "q": "Uranus and (moon or satellite or rings) since 2025-08",
+   "count": 23
+  },
+  {
+   "q": "all:\"S/2025 U1\"",
+   "count": 1,
+   "ids": [
+    "2608.16078"
+   ]
+  },
+  {
+   "q": "ura184",
+   "count": 0
+  },
+  {
+   "q": "Perdita AND Uranus",
+   "count": 5
+  },
+  {
+   "q": "Perdita AND Belinda",
+   "count": 3,
+   "ids": [
+    "2608.16078",
+    "2205.14272",
+    "2205.07542"
+   ]
+  },
+  {
+   "q": "Uranus AND JWST AND astrometry",
+   "count": 0
+  },
+  {
+   "q": "Uranus AND ephemeris AND satellites",
+   "count": 3,
+   "ids": [
+    "1508.02997",
+    "1506.00045",
+    "astro-ph/0203216"
+   ]
+  },
+  {
+   "q": "au:Jacobson_R AND Uranus",
+   "count": 0
+  },
+  {
+   "q": "Uranian inner moons",
+   "count": 4
+  },
+  {
+   "q": "El Moutamid author",
+   "count": 6
+  }
+ ],
+ "openalex_zenodo": [
+  {
+   "service": "OpenAlex",
+   "query": "\"S/2025 U1\"",
+   "utc": "2026-12-21T23:55:35.151464+00:00",
+   "count": 10,
+   "top": [
+    [
+     "2025-08-19",
+     "S/2025 U 1",
+     null
+    ],
+    [
+     "2026-10-01",
+     "Stability mapping of the new Uranian moon S/2025 U1 with updated masses for Cordelia, Ophelia, and Cressida",
+     "https://doi.org/10.1051/0004-6361/202558328"
+    ],
+    [
+     "2026-12-04",
+     "Blind_Test_on_the_Uranian_Inner_Moons",
+     "https://doi.org/10.5281/zenodo.24817034"
+    ],
+    [
+     "2026-12-04",
+     "Слепой_тест_спутников_Урана",
+     "https://doi.org/10.5281/zenodo.24817104"
+    ],
+    [
+     "2026-12-01",
+     "A 15% J2 Discrepancy in JPL's URA184 Ephemeris for 14 Inner Moons of Uranus",
+     "https://doi.org/10.5281/zenodo.24730281"
+    ],
+    [
+     "2026-11-05",
+     "Every moon, heard: I played all 459 known moons from their own orbits by one law, and it found 76 pairs that beat between the ears",
+     "https://doi.org/10.5281/zenodo.23986769"
+    ],
+    [
+     "2025-12-30",
+     "SSMD Theory II: Proto-Sun Origin, Magnetic Seed Generation, and Early Solar Rotation",
+     "https://doi.org/10.13005/ojps10.02.06"
+    ],
+    [
+     "2026-10-09",
+     "JWST Reveals the Kuiper Belt-like Compositions of the Uranian Rings and Small Moons",
+     "https://doi.org/10.3847/2041-8213/aeacc0"
+    ]
+   ]
+  },
+  {
+   "service": "OpenAlex",
+   "query": "ura184 ephemeris Uranus",
+   "utc": "2026-12-21T23:55:35.445122+00:00",
+   "count": 1,
+   "top": [
+    [
+     "2026-12-01",
+     "A 15% J2 Discrepancy in JPL's URA184 Ephemeris for 14 Inner Moons of Uranus",
+     "https://doi.org/10.5281/zenodo.24730281"
+    ]
+   ]
+  },
+  {
+   "service": "OpenAlex",
+   "query": "Perdita Belinda resonance libration",
+   "utc": "2026-12-21T23:55:35.843907+00:00",
+   "count": 3,
+   "top": [
+    [
+     "2026-10-01",
+     "Stability mapping of the new Uranian moon S/2025 U1 with updated masses for Cordelia, Ophelia, and Cressida",
+     "https://doi.org/10.1051/0004-6361/202558328"
+    ],
+    [
+     "2025-07-09",
+     "Stability of Uranus' Inner Satellites with Updated Masses for Cordelia, Ophelia, and Cressida.",
+     "https://doi.org/10.5194/epsc-dps2025-1184"
+    ],
+    [
+     "2025-03-20",
+     "Understanding the Formation of Saturn’s Regular Moons in the Context of Giant Planet Moons Formation Scenarios",
+     "https://doi.org/10.1007/s11214-025-01156-8"
+    ]
+   ]
+  },
+  {
+   "service": "OpenAlex",
+   "query": "inner moons of Uranus astrometry JWST",
+   "utc": "2026-12-21T23:55:38.136537+00:00",
+   "count": 55,
+   "top": [
+    [
+     "2024-05-01",
+     "JWST Spectrophotometry of the Small Satellites of Uranus and Neptune",
+     "https://doi.org/10.3847/psj/ad3d55"
+    ],
+    [
+     "2025-08-01",
+     "Spectral Trends across the Rings and Inner Moons of Uranus and Neptune from JWST NIRCam Images",
+     "https://doi.org/10.3847/psj/adf325"
+    ],
+    [
+     "2026-12-01",
+     "A 15% J2 Discrepancy in JPL's URA184 Ephemeris for 14 Inner Moons of Uranus",
+     "https://doi.org/10.5281/zenodo.24730281"
+    ],
+    [
+     "2024-09-13",
+     "Hot Jupiter's transmission spectroscopy at the eve of JWST observations",
+     "https://doi.org/10.70675/44b12df9z583ez4c35zac08z0091885c1bd9"
+    ],
+    [
+     "2024-09-03",
+     "The Mysterious Interior of Uranus: Final Report of the 2023 KISS Study",
+     "https://doi.org/10.7907/1k6kh-fjs61"
+    ],
+    [
+     "2026-03-01",
+     "Io and the Minor Jovian Moons - Prospects for JUICE",
+     "https://doi.org/10.1007/s11214-025-01263-6"
+    ],
+    [
+     "2024-01-12",
+     "The Uranus system from occultation observations (1977-2006): Rings, pole direction, gravity field, and masses of Cressida, Cordelia, and Ophelia",
+     "https://doi.org/10.1016/j.icarus.2024.115957"
+    ],
+    [
+     "2026-04-09",
+     "TOLIMAN mission: a low-cost space telescope for high-precision narrow-angle astrometry",
+     "https://doi.org/10.1117/1.jatis.12.2.024001"
+    ]
+   ]
+  },
+  {
+   "service": "OpenAlex",
+   "query": "Uranus satellites orbits ephemeris error inner moons",
+   "utc": "2026-12-21T23:55:38.930702+00:00",
+   "count": 99,
+   "top": [
+    [
+     "2026-12-01",
+     "A 15% J2 Discrepancy in JPL's URA184 Ephemeris for 14 Inner Moons of Uranus",
+     "https://doi.org/10.5281/zenodo.24730281"
+    ],
+    [
+     "2025-01-13",
+     "The Orbits of Uranus, Its Satellites and Rings, the Gravity Field of the Uranian System, and the Orientation of the Poles of Uranus and Its Satellites",
+     "https://doi.org/10.3847/1538-3881/ad99d1"
+    ],
+    [
+     "2024-11-17",
+     "Librations and obliquity of the largest moons of Uranus",
+     "https://doi.org/10.1016/j.icarus.2024.116371"
+    ],
+    [
+     "2024-05-01",
+     "JWST Spectrophotometry of the Small Satellites of Uranus and Neptune",
+     "https://doi.org/10.3847/psj/ad3d55"
+    ],
+    [
+     "2026-11-01",
+     "Gravity Imaging Radio Observer for Gravity and Ephemerides Estimation: Application to Uranus Orbiter and Probe Mission",
+     "https://doi.org/10.3847/psj/aeaff5"
+    ],
+    [
+     "2025-11-30",
+     "Preliminary Proof of the Feasibility of a Novel Mission Concept and Spacecraft Trajectory for Exploring Uranus with Small Satellites",
+     "https://doi.org/10.3390/aerospace12121069"
+    ],
+    [
+     "2025-03-01",
+     "Starship as an Enabling Option for a Uranus Flagship Mission",
+     "https://doi.org/10.1109/aero63441.2025.11068722"
+    ],
+    [
+     "2026-12-06",
+     "Searching for planetary normal modes in the rings of Uranus",
+     "https://doi.org/10.48550/arxiv.2612.10011"
+    ]
+   ]
+  },
+  {
+   "service": "OpenAlex",
+   "query": "Perdita Uranus moon orbit",
+   "utc": "2026-12-21T23:55:40.041750+00:00",
+   "count": 23,
+   "top": [
+    [
+     "2024-05-02",
+     "The moons of Uranus: Five candidate ocean worlds and a bevy of small satellites in an ice giant system",
+     "https://doi.org/10.5194/epsc2021-141"
+    ],
+    [
+     "2026-11-05",
+     "Uranus, in pairs: I played the moons of Pluto, Neptune and Uranus by one law, and found two new pairs at Uranus that beat between the ears",
+     "https://doi.org/10.5281/zenodo.23986767"
+    ],
+    [
+     "2025-07-09",
+     "Stability of Uranus' Inner Satellites with Updated Masses for Cordelia, Ophelia, and Cressida.",
+     "https://doi.org/10.5194/epsc-dps2025-1184"
+    ],
+    [
+     "2025-08-01",
+     "Spectral Trends across the Rings and Inner Moons of Uranus and Neptune from JWST NIRCam Images",
+     "https://doi.org/10.3847/psj/adf325"
+    ],
+    [
+     "2026-12-01",
+     "A 15% J2 Discrepancy in JPL's URA184 Ephemeris for 14 Inner Moons of Uranus",
+     "https://doi.org/10.5281/zenodo.24730281"
+    ],
+    [
+     "2026-10-01",
+     "Stability mapping of the new Uranian moon S/2025 U1 with updated masses for Cordelia, Ophelia, and Cressida",
+     "https://doi.org/10.1051/0004-6361/202558328"
+    ],
+    [
+     "2024-05-01",
+     "JWST Spectrophotometry of the Small Satellites of Uranus and Neptune",
+     "https://doi.org/10.3847/psj/ad3d55"
+    ],
+    [
+     "2026-10-09",
+     "JWST Reveals the Kuiper Belt-like Compositions of the Uranian Rings and Small Moons",
+     "https://doi.org/10.3847/2041-8213/aeacc0"
+    ]
+   ]
+  },
+  {
+   "service": "Zenodo",
+   "query": "\"S/2025 U1\"",
+   "utc": "2026-12-21T23:55:56.636376+00:00",
+   "count": 1,
+   "top": [
+    "A 15% J2 Discrepancy in JPL's URA184 Ephemeris for 14 Inner Moons of Uranus"
+   ]
+  },
+  {
+   "service": "Zenodo",
+   "query": "ura184",
+   "utc": "2026-12-21T23:55:57.827925+00:00",
+   "count": 1,
+   "top": [
+    "A 15% J2 Discrepancy in JPL's URA184 Ephemeris for 14 Inner Moons of Uranus"
+   ]
+  },
+  {
+   "service": "Zenodo",
+   "query": "Perdita Uranus",
+   "utc": "2026-12-21T23:56:01.946379+00:00",
+   "count": 1314,
+   "top": [
+    "Benchmarking Lipid Quantitation from Skin Swab Sebum-Rich Samples to Establish Mass Spectrometry-Based Diagnostic Methodology",
+    "Mixed-Methods Research: A Review of Foundations, Designs, and Integration",
+    "FIGURE 54 in Revealing the Baja California Peninsula's Hidden Treasures: An Annotated checklist of the native bees (Hymenoptera: Apoidea: Anthophila)",
+    "FIGURE 49 in Revealing the Baja California Peninsula's Hidden Treasures: An Annotated checklist of the native bees (Hymenoptera: Apoidea: Anthophila)",
+    "FIGURE 59 in Revealing the Baja California Peninsula's Hidden Treasures: An Annotated checklist of the native bees (Hymenoptera: Apoidea: Anthophila)",
+    "FIGURE 56 in Revealing the Baja California Peninsula's Hidden Treasures: An Annotated checklist of the native bees (Hymenoptera: Apoidea: Anthophila)"
+   ]
+  },
+  {
+   "service": "Zenodo",
+   "query": "Uranus inner moons astrometry",
+   "utc": "2026-12-21T23:56:09.063397+00:00",
+   "count": 113251,
+   "top": [
+    "The Moons of Uranus",
+    "Datasets for \"Compositions and Interior Structures of the Large Moons of Uranus and Implications for Future Spacecraft Observations\"",
+    "Triple shadow phenomena on Jupiter, Saturn and Uranus from 1000 CE to 3000 CE",
+    "Optical interferometry and astrometry of exoplanets",
+    "Moon-moon Scattering and the Origin of Irregular and Runaway Moons",
+    "On the Inner Satellites of Uranus"
+   ]
+  }
+ ],
+ "decisive_prior_art": {
+  "id": "doi:10.5281/zenodo.24730281",
+  "date": "2026-12-01",
+  "title": "A 15% J2 Discrepancy in JPL's URA184 Ephemeris for 14 Inner Moons of Uranus",
+  "covers": "J2 15 percent too high in ura184, 1986 Voyager misses, 2023 JWST misses for Puck, Juliet, Rosalind; ura115 better",
+  "stated_gap": "accuracy of post 2023 orbits not established (2025 JWST control failed; 2026 untested)"
+ },
+ "not_checked": [
+  "MPC and MPEC circulars were not searched by query",
+  "ADS was not searched",
+  "whether JPL has an unreleased newer solution"
+ ],
+ "round2_refresh": {
+  "utc_window": "2026-12-22T01:11Z to 2026-12-22T01:15Z",
+  "skydex": {
+   "repo": "macrogrants/skydex",
+   "main_commit": "99e147eedb8fc25fd0fed75c77aa3e48f19f2514",
+   "main_commit_utc": "2026-12-22T00:40:36Z",
+   "files": 25260,
+   "csv": 5365,
+   "psv": 534,
+   "open_pull_requests": 25,
+   "open_pull_request_titles_read": 25,
+   "code_search_counts": {
+    "ura184": 4,
+    "ura115": 0,
+    "Perdita": 3,
+    "\"S/2025 U1\"": 4,
+    "\"Uranus XXVIII\"": 0,
+    "75052": 279
+   },
+   "pull_request_search_counts": {
+    "ura184": 0,
+    "ura115": 0,
+    "Perdita": 0,
+    "\"S/2025 U1\"": 0,
+    "\"Uranus XXVIII\"": 0,
+    "75052": 0
+   },
+   "note": "75052 is also a common number, so its 279 code hits are mostly unrelated and were not read one by one"
+  },
+  "arxiv": [
+   {
+    "q": "all:\"S/2025 U1\"",
+    "count": 1,
+    "ids": [
+     "2608.16078"
+    ]
+   },
+   {
+    "q": "all:\"S/2025 U 1\"",
+    "count": 0
+   },
+   {
+    "q": "all:\"Uranus XXVIII\"",
+    "count": 0
+   },
+   {
+    "q": "all:ura184",
+    "count": 0
+   },
+   {
+    "q": "all:Perdita AND all:Uranus",
+    "count": 5
+   },
+   {
+    "q": "all:Uranus AND all:JWST AND all:astrometry",
+    "count": 0
+   },
+   {
+    "q": "all:Uranus AND all:\"inner moons\"",
+    "count": 6
+   }
+  ],
+  "openalex": [
+   {
+    "q": "\"S/2025 U1\"",
+    "count": 10
+   },
+   {
+    "q": "ura184",
+    "count": 2
+   },
+   {
+    "q": "Uranus XXVIII",
+    "count": 283
+   },
+   {
+    "q": "Perdita Uranus JWST astrometry",
+    "count": 6
+   }
+  ],
+  "zenodo": [
+   {
+    "q": "\"S/2025 U1\"",
+    "count": 1
+   },
+   {
+    "q": "ura184",
+    "count": 1
+   }
+  ],
+  "limits": [
+   "Pull request titles were read, not every changed file.",
+   "OpenAlex and Zenodo lists were read for the first 6 and 5 records, newest first.",
+   "ADS and the MPC observation database were not queried here. The referee got empty answers from the MPC for this object, which does not prove that no other astrometry exists.",
+   "The Brozovic et al. DPS 2026 abstract and the Eos article were found by the referee; they are cited from the referee report and were not read here.",
+   "Unpublished follow up by the teams of programs 6379 and 9482 cannot be seen in public searches."
+  ],
+  "primary_sources": {
+   "cbet_5593": {
+    "url": "https://www.cbat.eps.harvard.edu/iau/cbet/005500/CBET005593.txt",
+    "radius_km": "56250 +/- 250",
+    "period_days": "0.402",
+    "positions": 10
+   },
+   "mpec_2026_f170": {
+    "url": "https://minorplanetcenter.net/mpec/K26/K26FH0.html",
+    "title": "Numbering of regular satellite Uranus XXVIII"
+   },
+   "jpl_mean_elements": {
+    "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+    "a_km": "57844",
+    "e": "0.039",
+    "period_days": "0.4201",
+    "ephemeris": "URA184",
+    "note": "the header of the archived Horizons tables prints 0.4210"
+   },
+   "zenodo_24730281": {
+    "url": "https://zenodo.org/records/24730282/files/01_report.pdf",
+    "sha256": "62816f32cafe6b4bdf1046d97eedea1f80c97b590ca1a803637dd39748288101",
+    "page": 10,
+    "quote": "Post-2023 positions untested: The 2025 JWST control failed and 2026 was not tested."
+   }
+  },
+  "from_the_referee": [
+   "https://eos.org/articles/uranuss-small-moons-are-dark-red-and-water-poor",
+   "https://baas.aas.org/pub/2026n7i105p01"
+  ]
+ }
+}
